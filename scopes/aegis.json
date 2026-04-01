@@ -1,0 +1,25 @@
+{
+  "mcp_servers": {
+    "aegis": {
+      "command": "bun",
+      "args": ["run", "/Users/prismo/Projects/sc-monorepo/unna-guard-aegis/mcp/src/index.ts"],
+      "env": {
+        "AEGIS_API_URL": "http://localhost:3002"
+      }
+    }
+  },
+  "allowed_tools": [
+    "mcp__aegis__aegis_list_emails",
+    "mcp__aegis__aegis_get_email",
+    "mcp__aegis__aegis_search_emails",
+    "mcp__aegis__aegis_sender_profile",
+    "mcp__aegis__aegis_domain_analysis",
+    "mcp__aegis__aegis_threat_patterns",
+    "mcp__aegis__aegis_similar_emails",
+    "mcp__aegis__aegis_recipient_exposure",
+    "mcp__aegis__aegis_analyze_email",
+    "mcp__aegis__aegis_analyze_batch"
+  ],
+  "default_model": "sonnet",
+  "max_timeout": 300
+}

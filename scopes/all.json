@@ -1,0 +1,21 @@
+{
+  "mcp_servers": {
+    "generic-extractor": {
+      "type": "http",
+      "url": "http://localhost:3003/mcp"
+    },
+    "aegis": {
+      "command": "bun",
+      "args": ["run", "/Users/prismo/Projects/sc-monorepo/unna-guard-aegis/mcp/src/index.ts"],
+      "env": {
+        "AEGIS_API_URL": "http://localhost:3002"
+      }
+    }
+  },
+  "allowed_tools": [
+    "mcp__generic-extractor__*",
+    "mcp__aegis__*"
+  ],
+  "default_model": "sonnet",
+  "max_timeout": 600
+}

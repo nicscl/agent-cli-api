@@ -1,0 +1,16 @@
+{
+  "mcp_servers": {
+    "generic-extractor": {
+      "type": "http",
+      "url": "http://localhost:3003/mcp"
+    }
+  },
+  "allowed_tools": [
+    "mcp__generic-extractor__get_extraction_snapshot",
+    "mcp__generic-extractor__get_node",
+    "mcp__generic-extractor__get_content",
+    "mcp__generic-extractor__list_extractions"
+  ],
+  "default_model": "sonnet",
+  "max_timeout": 600
+}

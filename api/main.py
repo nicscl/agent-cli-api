@@ -6,7 +6,7 @@ from dotenv import load_dotenv
 from fastapi import FastAPI
 
 from api.config import get_settings
-from api.routers import health, pnr, run
+from api.routers import health, pnr, run, scoped
 
 # Load .env from project root
 load_dotenv(Path(__file__).resolve().parent.parent / ".env")
@@ -49,6 +49,7 @@ app = FastAPI(
 app.include_router(health.router)
 app.include_router(run.router)
 app.include_router(pnr.router)
+app.include_router(scoped.router)
 
 
 if __name__ == "__main__":
